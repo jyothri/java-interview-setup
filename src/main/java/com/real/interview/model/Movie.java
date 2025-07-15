@@ -1,4 +1,4 @@
 package com.real.interview.model;
 
-public class Movie {
+public record Movie(Long id, String title, Integer year) {
 }
